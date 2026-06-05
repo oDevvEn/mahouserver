@@ -1,0 +1,13 @@
+{
+  "itemGroup.mahouserver": "Example Mod Tab",
+  "block.mahouserver.example_block": "Example Block",
+  "item.mahouserver.example_item": "Example Item",
+
+  "mahouserver.configuration.title": "mahou!server Configs",
+  "mahouserver.configuration.section.mahouserver.common.toml": "mahou!server Configs",
+  "mahouserver.configuration.section.mahouserver.common.toml.title": "mahou!server Configs",
+  "mahouserver.configuration.items": "Item List",
+  "mahouserver.configuration.logDirtBlock": "Log Dirt Block",
+  "mahouserver.configuration.magicNumberIntroduction": "Magic Number Text",
+  "mahouserver.configuration.magicNumber": "Magic Number"
+}
