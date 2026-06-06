@@ -1,8 +1,8 @@
 package dev.catboys.mahouserver.TabList;
 
 import dev.catboys.mahouserver.Config;
-import dev.catboys.mahouserver.mahouserver;
 import dev.catboys.mahouserver.Utils.FancyFormat;
+import dev.catboys.mahouserver.Utils.ServerStats;
 import net.minecraft.network.protocol.game.ClientboundTabListPacket;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -31,7 +31,7 @@ public class TabList {
     public static void onServerTick(ServerTickEvent.Post event) {
         if (event.getServer().getTickCount() % Config.TAB_UPDATE_RATE.get() != 0) return;
         
-        for (ServerPlayer player : mahouserver.server.getPlayerList().getPlayers()) {
+        for (ServerPlayer player : ServerStats.server.getPlayerList().getPlayers()) {
             updateTabList(player);
         }
     }
