@@ -14,7 +14,7 @@ displayURL="${mod_website}"
 #credits=""
 authors="DevvEn"
 description='''
-Server side mod made for a private minecraft server
+Server side mod that adds some features..
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
